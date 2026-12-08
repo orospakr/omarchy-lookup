@@ -1,0 +1,21 @@
+{
+  "title": "Look Up",
+  "loading": "Looking up word…",
+  "loadingWord": "Looking up \"%1\"…",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyTooltip": "Copy word and top definition",
+  "pronounceTooltip": "Play pronunciation",
+  "closeTooltip": "Close (Esc)",
+  "backTooltip": "Back to \"%1\"",
+  "stemHint": "from \"%1\"",
+  "synonyms": "Synonyms",
+  "cached": "Cached",
+  "notFoundTitle": "No definition found",
+  "notFoundBody": "No dictionary entry was found for \"%1\".",
+  "noWordTitle": "No word detected",
+  "noWordBody": "Could not read a word under the cursor.",
+  "errorTitle": "Look Up failed",
+  "errorFallback": "Could not complete the lookup right now.",
+  "footerHint": "Esc or click outside to close"
+}

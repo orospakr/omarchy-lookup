@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "ca.orospakr.lookup",
+  "name": "Look Up",
+  "version": "0.1.0",
+  "author": "Andrew Clunis",
+  "license": "MIT",
+  "description": "macOS-style Look Up / Force Touch popup dictionary — long-click any word on screen to define it",
+  "kinds": [
+    "service",
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "overlay": "LookupOverlay.qml"
+  }
+}
